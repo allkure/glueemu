@@ -1,6 +1,6 @@
 # GlueEmu
 
-**Generative conformational sampling with physics-based scoring locates non-canonical molecular glue degrons and predicts clinical resistance liabilities**
+**Generative sampling with physics-based scoring locates non-canonical molecular glue degrons and clinical resistance**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
