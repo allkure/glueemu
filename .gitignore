@@ -10,3 +10,7 @@ build/
 *.xtc
 *.npz
 output_figures/
+
+# Text files (tokens, notes); keep dependency lists
+*.txt
+!requirements*.txt
