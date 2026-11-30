@@ -1,0 +1,2668 @@
+{
+  "n_total_1nt_missense": 103,
+  "tier1_top20": [
+    {
+      "mutation": "Y1385C",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "C",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>TGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385D",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "D",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>GAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385F",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "F",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>TTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385H",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "H",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>CAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385N",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "N",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>AAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385S",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "S",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>TCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "R1360Q",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "Q",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>CAG(CpG)"
+      ],
+      "is_cpg": true,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "R1360W",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "W",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>TGG(CpG)"
+      ],
+      "is_cpg": true,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "R1360G",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "G",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>GGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "R1360L",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "L",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>CTG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "D1389A",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "A",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389E",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "E",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GAA",
+        "GAC>GAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611"
+      ]
+    },
+    {
+      "mutation": "D1389G",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "G",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389H",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "H",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>CAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389N",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "N",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>AAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389V",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "V",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389Y",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "Y",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>TAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "R1382G",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "G",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>GGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "R1382K",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "K",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>AAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611"
+      ]
+    },
+    {
+      "mutation": "R1382M",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "M",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>ATG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    }
+  ],
+  "all_snvs": [
+    {
+      "mutation": "P1357A",
+      "resi": 1357,
+      "wt": "P",
+      "mt": "A",
+      "codon": "CCT",
+      "nt_changes": [
+        "CCT>GCT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 11,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.83A)",
+        "Y355(4.07A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1357H",
+      "resi": 1357,
+      "wt": "P",
+      "mt": "H",
+      "codon": "CCT",
+      "nt_changes": [
+        "CCT>CAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 11,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.83A)",
+        "Y355(4.07A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1357L",
+      "resi": 1357,
+      "wt": "P",
+      "mt": "L",
+      "codon": "CCT",
+      "nt_changes": [
+        "CCT>CTT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 11,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.83A)",
+        "Y355(4.07A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1357R",
+      "resi": 1357,
+      "wt": "P",
+      "mt": "R",
+      "codon": "CCT",
+      "nt_changes": [
+        "CCT>CGT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 11,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.83A)",
+        "Y355(4.07A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1357S",
+      "resi": 1357,
+      "wt": "P",
+      "mt": "S",
+      "codon": "CCT",
+      "nt_changes": [
+        "CCT>TCT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 11,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.83A)",
+        "Y355(4.07A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1357T",
+      "resi": 1357,
+      "wt": "P",
+      "mt": "T",
+      "codon": "CCT",
+      "nt_changes": [
+        "CCT>ACT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 11,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.83A)",
+        "Y355(4.07A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "R1360G",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "G",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>GGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "R1360L",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "L",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>CTG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "R1360P",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "P",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>CCG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts",
+        "proline_helix_breaker_fold_risk"
+      ]
+    },
+    {
+      "mutation": "R1360Q",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "Q",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>CAG(CpG)"
+      ],
+      "is_cpg": true,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "R1360W",
+      "resi": 1360,
+      "wt": "R",
+      "mt": "W",
+      "codon": "CGG",
+      "nt_changes": [
+        "CGG>TGG(CpG)"
+      ],
+      "is_cpg": true,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 33,
+      "total_ternary_contacts": 33,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F102(3.38A)",
+        "I152(3.18A)"
+      ],
+      "flags": [
+        "R1360_Lon_F102_I152_33contacts"
+      ]
+    },
+    {
+      "mutation": "T1363A",
+      "resi": 1363,
+      "wt": "T",
+      "mt": "A",
+      "codon": "ACT",
+      "nt_changes": [
+        "ACT>GCT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 2,
+      "total_ternary_contacts": 2,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "I152(3.25A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "T1363I",
+      "resi": 1363,
+      "wt": "T",
+      "mt": "I",
+      "codon": "ACT",
+      "nt_changes": [
+        "ACT>ATT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 2,
+      "total_ternary_contacts": 2,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "I152(3.25A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "T1363N",
+      "resi": 1363,
+      "wt": "T",
+      "mt": "N",
+      "codon": "ACT",
+      "nt_changes": [
+        "ACT>AAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 2,
+      "total_ternary_contacts": 2,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "I152(3.25A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "T1363P",
+      "resi": 1363,
+      "wt": "T",
+      "mt": "P",
+      "codon": "ACT",
+      "nt_changes": [
+        "ACT>CCT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 2,
+      "total_ternary_contacts": 2,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "I152(3.25A)"
+      ],
+      "flags": [
+        "proline_helix_breaker_fold_risk"
+      ]
+    },
+    {
+      "mutation": "T1363S",
+      "resi": 1363,
+      "wt": "T",
+      "mt": "S",
+      "codon": "ACT",
+      "nt_changes": [
+        "ACT>TCT",
+        "ACT>AGT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 2,
+      "total_ternary_contacts": 2,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "I152(3.25A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "Q1364E",
+      "resi": 1364,
+      "wt": "Q",
+      "mt": "E",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>GAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 12,
+      "total_ternary_contacts": 12,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(4.17A)",
+        "F150(3.86A)",
+        "I152(4.03A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1364H",
+      "resi": 1364,
+      "wt": "Q",
+      "mt": "H",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CAC",
+        "CAG>CAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 12,
+      "total_ternary_contacts": 12,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(4.17A)",
+        "F150(3.86A)",
+        "I152(4.03A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1364K",
+      "resi": 1364,
+      "wt": "Q",
+      "mt": "K",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>AAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 12,
+      "total_ternary_contacts": 12,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(4.17A)",
+        "F150(3.86A)",
+        "I152(4.03A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1364L",
+      "resi": 1364,
+      "wt": "Q",
+      "mt": "L",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CTG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 12,
+      "total_ternary_contacts": 12,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(4.17A)",
+        "F150(3.86A)",
+        "I152(4.03A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1364P",
+      "resi": 1364,
+      "wt": "Q",
+      "mt": "P",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CCG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 12,
+      "total_ternary_contacts": 12,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(4.17A)",
+        "F150(3.86A)",
+        "I152(4.03A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact",
+        "proline_helix_breaker_fold_risk"
+      ]
+    },
+    {
+      "mutation": "Q1364R",
+      "resi": 1364,
+      "wt": "Q",
+      "mt": "R",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 12,
+      "total_ternary_contacts": 12,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(4.17A)",
+        "F150(3.86A)",
+        "I152(4.03A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1367E",
+      "resi": 1367,
+      "wt": "Q",
+      "mt": "E",
+      "codon": "CAA",
+      "nt_changes": [
+        "CAA>GAA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.48A)",
+        "G151(3.47A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1367H",
+      "resi": 1367,
+      "wt": "Q",
+      "mt": "H",
+      "codon": "CAA",
+      "nt_changes": [
+        "CAA>CAC",
+        "CAA>CAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.48A)",
+        "G151(3.47A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1367K",
+      "resi": 1367,
+      "wt": "Q",
+      "mt": "K",
+      "codon": "CAA",
+      "nt_changes": [
+        "CAA>AAA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.48A)",
+        "G151(3.47A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1367L",
+      "resi": 1367,
+      "wt": "Q",
+      "mt": "L",
+      "codon": "CAA",
+      "nt_changes": [
+        "CAA>CTA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.48A)",
+        "G151(3.47A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "Q1367P",
+      "resi": 1367,
+      "wt": "Q",
+      "mt": "P",
+      "codon": "CAA",
+      "nt_changes": [
+        "CAA>CCA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.48A)",
+        "G151(3.47A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact",
+        "proline_helix_breaker_fold_risk"
+      ]
+    },
+    {
+      "mutation": "Q1367R",
+      "resi": 1367,
+      "wt": "Q",
+      "mt": "R",
+      "codon": "CAA",
+      "nt_changes": [
+        "CAA>CGA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.48A)",
+        "G151(3.47A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372A",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "A",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372E",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "E",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GAA",
+        "GAC>GAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372G",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "G",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372H",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "H",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>CAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372N",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "N",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>AAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372V",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "V",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "D1372Y",
+      "resi": 1372,
+      "wt": "D",
+      "mt": "Y",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>TAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.52A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "R1373G",
+      "resi": 1373,
+      "wt": "R",
+      "mt": "G",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>GGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 16,
+      "crbn_partners": [
+        "F150(4.37A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "R1373K",
+      "resi": 1373,
+      "wt": "R",
+      "mt": "K",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>AAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 16,
+      "crbn_partners": [
+        "F150(4.37A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "R1373M",
+      "resi": 1373,
+      "wt": "R",
+      "mt": "M",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>ATG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 16,
+      "crbn_partners": [
+        "F150(4.37A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "R1373S",
+      "resi": 1373,
+      "wt": "R",
+      "mt": "S",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>AGC",
+        "AGG>AGT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 16,
+      "crbn_partners": [
+        "F150(4.37A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "R1373T",
+      "resi": 1373,
+      "wt": "R",
+      "mt": "T",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>ACG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 16,
+      "crbn_partners": [
+        "F150(4.37A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "R1373W",
+      "resi": 1373,
+      "wt": "R",
+      "mt": "W",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>TGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 16,
+      "crbn_partners": [
+        "F150(4.37A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1374A",
+      "resi": 1374,
+      "wt": "P",
+      "mt": "A",
+      "codon": "CCC",
+      "nt_changes": [
+        "CCC>GCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.81A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1374H",
+      "resi": 1374,
+      "wt": "P",
+      "mt": "H",
+      "codon": "CCC",
+      "nt_changes": [
+        "CCC>CAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.81A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1374L",
+      "resi": 1374,
+      "wt": "P",
+      "mt": "L",
+      "codon": "CCC",
+      "nt_changes": [
+        "CCC>CTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.81A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1374R",
+      "resi": 1374,
+      "wt": "P",
+      "mt": "R",
+      "codon": "CCC",
+      "nt_changes": [
+        "CCC>CGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.81A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1374S",
+      "resi": 1374,
+      "wt": "P",
+      "mt": "S",
+      "codon": "CCC",
+      "nt_changes": [
+        "CCC>TCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.81A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "P1374T",
+      "resi": 1374,
+      "wt": "P",
+      "mt": "T",
+      "codon": "CCC",
+      "nt_changes": [
+        "CCC>ACC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 14,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "F150(3.81A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "I1378F",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "F",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>TTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "I1378L",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "L",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>CTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "I1378M",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "M",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>ATG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "I1378N",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "N",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>AAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "I1378S",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "S",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>AGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "I1378T",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "T",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>ACC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "I1378V",
+      "resi": 1378,
+      "wt": "I",
+      "mt": "V",
+      "codon": "ATC",
+      "nt_changes": [
+        "ATC>GTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 6,
+      "total_ternary_contacts": 6,
+      "monomer_4cli_neighbors": 6,
+      "crbn_partners": [
+        "F150(3.36A)"
+      ],
+      "flags": [
+        "Lon_F150_wedge_contact"
+      ]
+    },
+    {
+      "mutation": "R1382G",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "G",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>GGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "R1382K",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "K",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>AAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611"
+      ]
+    },
+    {
+      "mutation": "R1382M",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "M",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>ATG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "R1382S",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "S",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>AGC",
+        "AGG>AGT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "R1382T",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "T",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>ACG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "R1382W",
+      "resi": 1382,
+      "wt": "R",
+      "mt": "W",
+      "codon": "AGG",
+      "nt_changes": [
+        "AGG>TGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 7,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 23,
+      "monomer_4cli_neighbors": 9,
+      "crbn_partners": [
+        "D149(2.55A)",
+        "F150(3.49A)"
+      ],
+      "flags": [
+        "R1382_D149_2.55A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "Y1385C",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "C",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>TGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385D",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "D",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>GAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385F",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "F",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>TTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385H",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "H",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>CAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385N",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "N",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>AAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "Y1385S",
+      "resi": 1385,
+      "wt": "Y",
+      "mt": "S",
+      "codon": "TAC",
+      "nt_changes": [
+        "TAC>TCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 53,
+      "n_ppi_contacts": 11,
+      "total_ternary_contacts": 64,
+      "monomer_4cli_neighbors": 7,
+      "crbn_partners": [
+        "H353(3.69A)",
+        "E377(3.19A)"
+      ],
+      "flags": [
+        "Y1385_TRI611_53contacts_and_E377_Hbond",
+        "loss_of_aromatic_ring",
+        "loss_of_OH_E377_Hbond"
+      ]
+    },
+    {
+      "mutation": "C1386F",
+      "resi": 1386,
+      "wt": "C",
+      "mt": "F",
+      "codon": "TGC",
+      "nt_changes": [
+        "TGC>TTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 3,
+      "total_ternary_contacts": 3,
+      "monomer_4cli_neighbors": 11,
+      "crbn_partners": [
+        "H353(4.29A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "C1386G",
+      "resi": 1386,
+      "wt": "C",
+      "mt": "G",
+      "codon": "TGC",
+      "nt_changes": [
+        "TGC>GGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 3,
+      "total_ternary_contacts": 3,
+      "monomer_4cli_neighbors": 11,
+      "crbn_partners": [
+        "H353(4.29A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "C1386R",
+      "resi": 1386,
+      "wt": "C",
+      "mt": "R",
+      "codon": "TGC",
+      "nt_changes": [
+        "TGC>CGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 3,
+      "total_ternary_contacts": 3,
+      "monomer_4cli_neighbors": 11,
+      "crbn_partners": [
+        "H353(4.29A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "C1386S",
+      "resi": 1386,
+      "wt": "C",
+      "mt": "S",
+      "codon": "TGC",
+      "nt_changes": [
+        "TGC>AGC",
+        "TGC>TCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 3,
+      "total_ternary_contacts": 3,
+      "monomer_4cli_neighbors": 11,
+      "crbn_partners": [
+        "H353(4.29A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "C1386W",
+      "resi": 1386,
+      "wt": "C",
+      "mt": "W",
+      "codon": "TGC",
+      "nt_changes": [
+        "TGC>TGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 3,
+      "total_ternary_contacts": 3,
+      "monomer_4cli_neighbors": 11,
+      "crbn_partners": [
+        "H353(4.29A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "C1386Y",
+      "resi": 1386,
+      "wt": "C",
+      "mt": "Y",
+      "codon": "TGC",
+      "nt_changes": [
+        "TGC>TAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 3,
+      "total_ternary_contacts": 3,
+      "monomer_4cli_neighbors": 11,
+      "crbn_partners": [
+        "H353(4.29A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "Q1388E",
+      "resi": 1388,
+      "wt": "Q",
+      "mt": "E",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>GAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 9,
+      "n_ppi_contacts": 7,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "W386(3.35A)",
+        "V388(3.57A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "Q1388H",
+      "resi": 1388,
+      "wt": "Q",
+      "mt": "H",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CAC",
+        "CAG>CAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 9,
+      "n_ppi_contacts": 7,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "W386(3.35A)",
+        "V388(3.57A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "Q1388K",
+      "resi": 1388,
+      "wt": "Q",
+      "mt": "K",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>AAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 9,
+      "n_ppi_contacts": 7,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "W386(3.35A)",
+        "V388(3.57A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "Q1388L",
+      "resi": 1388,
+      "wt": "Q",
+      "mt": "L",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CTG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 9,
+      "n_ppi_contacts": 7,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "W386(3.35A)",
+        "V388(3.57A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "Q1388P",
+      "resi": 1388,
+      "wt": "Q",
+      "mt": "P",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CCG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 9,
+      "n_ppi_contacts": 7,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "W386(3.35A)",
+        "V388(3.57A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact",
+        "proline_helix_breaker_fold_risk"
+      ]
+    },
+    {
+      "mutation": "Q1388R",
+      "resi": 1388,
+      "wt": "Q",
+      "mt": "R",
+      "codon": "CAG",
+      "nt_changes": [
+        "CAG>CGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 9,
+      "n_ppi_contacts": 7,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "W386(3.35A)",
+        "V388(3.57A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "D1389A",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "A",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GCC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389E",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "E",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GAA",
+        "GAC>GAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611"
+      ]
+    },
+    {
+      "mutation": "D1389G",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "G",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GGC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389H",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "H",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>CAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389N",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "N",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>AAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389V",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "V",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>GTC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "D1389Y",
+      "resi": 1389,
+      "wt": "D",
+      "mt": "Y",
+      "codon": "GAC",
+      "nt_changes": [
+        "GAC>TAC"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 11,
+      "n_ppi_contacts": 17,
+      "total_ternary_contacts": 28,
+      "monomer_4cli_neighbors": 8,
+      "crbn_partners": [
+        "N351(3.36A)",
+        "H353(2.66A)",
+        "Y355(3.57A)"
+      ],
+      "flags": [
+        "D1389_H353_2.66A_salt_bridge_and_TRI611",
+        "salt_bridge_ablated"
+      ]
+    },
+    {
+      "mutation": "P1390A",
+      "resi": 1390,
+      "wt": "P",
+      "mt": "A",
+      "codon": "CCG",
+      "nt_changes": [
+        "CCG>GCG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 2,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 5,
+      "crbn_partners": [
+        "H357(4.47A)",
+        "H397(3.37A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "P1390L",
+      "resi": 1390,
+      "wt": "P",
+      "mt": "L",
+      "codon": "CCG",
+      "nt_changes": [
+        "CCG>CTG(CpG)"
+      ],
+      "is_cpg": true,
+      "n_lig_contacts": 2,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 5,
+      "crbn_partners": [
+        "H357(4.47A)",
+        "H397(3.37A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "P1390Q",
+      "resi": 1390,
+      "wt": "P",
+      "mt": "Q",
+      "codon": "CCG",
+      "nt_changes": [
+        "CCG>CAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 2,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 5,
+      "crbn_partners": [
+        "H357(4.47A)",
+        "H397(3.37A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "P1390R",
+      "resi": 1390,
+      "wt": "P",
+      "mt": "R",
+      "codon": "CCG",
+      "nt_changes": [
+        "CCG>CGG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 2,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 5,
+      "crbn_partners": [
+        "H357(4.47A)",
+        "H397(3.37A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "P1390S",
+      "resi": 1390,
+      "wt": "P",
+      "mt": "S",
+      "codon": "CCG",
+      "nt_changes": [
+        "CCG>TCG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 2,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 5,
+      "crbn_partners": [
+        "H357(4.47A)",
+        "H397(3.37A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "P1390T",
+      "resi": 1390,
+      "wt": "P",
+      "mt": "T",
+      "codon": "CCG",
+      "nt_changes": [
+        "CCG>ACG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 2,
+      "n_ppi_contacts": 14,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 5,
+      "crbn_partners": [
+        "H357(4.47A)",
+        "H397(3.37A)"
+      ],
+      "flags": [
+        "TBD_TRI611_turn_contact"
+      ]
+    },
+    {
+      "mutation": "D1391A",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "A",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>GCT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "D1391E",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "E",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>GAA",
+        "GAT>GAG"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "D1391G",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "G",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>GGT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "D1391H",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "H",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>CAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "D1391N",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "N",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>AAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "D1391V",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "V",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>GTT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "D1391Y",
+      "resi": 1391,
+      "wt": "D",
+      "mt": "Y",
+      "codon": "GAT",
+      "nt_changes": [
+        "GAT>TAT"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 16,
+      "total_ternary_contacts": 16,
+      "monomer_4cli_neighbors": 4,
+      "crbn_partners": [
+        "Y355(3.48A)",
+        "H357(4.14A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "V1392A",
+      "resi": 1392,
+      "wt": "V",
+      "mt": "A",
+      "codon": "GTA",
+      "nt_changes": [
+        "GTA>GCA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 10,
+      "crbn_partners": [
+        "H353(4.45A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "V1392E",
+      "resi": 1392,
+      "wt": "V",
+      "mt": "E",
+      "codon": "GTA",
+      "nt_changes": [
+        "GTA>GAA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 10,
+      "crbn_partners": [
+        "H353(4.45A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "V1392G",
+      "resi": 1392,
+      "wt": "V",
+      "mt": "G",
+      "codon": "GTA",
+      "nt_changes": [
+        "GTA>GGA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 10,
+      "crbn_partners": [
+        "H353(4.45A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "V1392I",
+      "resi": 1392,
+      "wt": "V",
+      "mt": "I",
+      "codon": "GTA",
+      "nt_changes": [
+        "GTA>ATA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 10,
+      "crbn_partners": [
+        "H353(4.45A)"
+      ],
+      "flags": []
+    },
+    {
+      "mutation": "V1392L",
+      "resi": 1392,
+      "wt": "V",
+      "mt": "L",
+      "codon": "GTA",
+      "nt_changes": [
+        "GTA>CTA",
+        "GTA>TTA"
+      ],
+      "is_cpg": false,
+      "n_lig_contacts": 0,
+      "n_ppi_contacts": 1,
+      "total_ternary_contacts": 1,
+      "monomer_4cli_neighbors": 10,
+      "crbn_partners": [
+        "H353(4.45A)"
+      ],
+      "flags": []
+    }
+  ]
+}

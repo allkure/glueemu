@@ -1,0 +1,202 @@
+{
+  "check1": {
+    "G01_10DW_KAT2A": {
+      "pdb": "10DW",
+      "class": "degron_independent_Tyr",
+      "release": "2026-08-12",
+      "boltz2": {
+        "n": 5,
+        "DockQ_mean": 0.151,
+        "DockQ_max": 0.263,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.652,
+        "pair_ipTM_mean": 0.479,
+        "lig_min": 4.1
+      },
+      "bioemu2": {
+        "n": 10,
+        "DockQ_mean": 0.323,
+        "DockQ_max": 0.361,
+        "n_ge_0.49": 0,
+        "lig_min": 1.15
+      }
+    },
+    "G02_9NFR_VAV1": {
+      "pdb": "9NFR",
+      "class": "non_canonical_RT_loop",
+      "release": "2025-07-09",
+      "boltz2": {
+        "n": 5,
+        "DockQ_mean": 0.007,
+        "DockQ_max": 0.013,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.781,
+        "pair_ipTM_mean": 0.538,
+        "lig_min": null
+      },
+      "bioemu2": {
+        "n": 10,
+        "DockQ_mean": 0.008,
+        "DockQ_max": 0.011,
+        "n_ge_0.49": 0,
+        "lig_min": null
+      }
+    },
+    "G03_9H59_NEK7": {
+      "pdb": "9H59",
+      "class": "kinase_Nlobe_Gloop",
+      "release": "2025-06-25",
+      "boltz2": {
+        "n": 5,
+        "DockQ_mean": 0.007,
+        "DockQ_max": 0.007,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.665,
+        "pair_ipTM_mean": 0.605,
+        "lig_min": 1.34
+      },
+      "bioemu2": {
+        "n": 10,
+        "DockQ_mean": 0.007,
+        "DockQ_max": 0.007,
+        "n_ge_0.49": 0,
+        "lig_min": 2.03
+      }
+    },
+    "G04_8TZX_WIZ": {
+      "pdb": "8TZX",
+      "class": "canonical_C2H2_ZF_control",
+      "release": "2024-07-10",
+      "boltz2": {
+        "n": 5,
+        "DockQ_mean": 0.772,
+        "DockQ_max": 0.775,
+        "n_ge_0.49": 5,
+        "ipTM_mean": 0.973,
+        "pair_ipTM_mean": 0.929,
+        "lig_min": 1.51
+      },
+      "bioemu2": {
+        "n": 10,
+        "DockQ_mean": 0.624,
+        "DockQ_max": 0.662,
+        "n_ge_0.49": 10,
+        "lig_min": 0.7
+      }
+    }
+  },
+  "check2": {
+    "stage1_boltz2": {
+      "S01_P1_Nlobe_Gloop": {
+        "n": 5,
+        "DockQ_mean": 0.024,
+        "DockQ_max": 0.033,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.779,
+        "top_ipTM_pose_DockQ": 0.0325,
+        "lig_min": 1.38,
+        "y1385_flip_rate": 1.0
+      },
+      "S02_P2_alphaC": {
+        "n": 5,
+        "DockQ_mean": 0.039,
+        "DockQ_max": 0.039,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.878,
+        "top_ipTM_pose_DockQ": 0.0382,
+        "lig_min": 4.3,
+        "y1385_flip_rate": 1.0
+      },
+      "S03_P3_Aloop_P1": {
+        "n": 5,
+        "DockQ_mean": 0.039,
+        "DockQ_max": 0.039,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.939,
+        "top_ipTM_pose_DockQ": 0.0388,
+        "lig_min": 1.86,
+        "y1385_flip_rate": 0.8
+      },
+      "S04_P4_Clobe_alphaI": {
+        "n": 5,
+        "DockQ_mean": 0.062,
+        "DockQ_max": 0.105,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.808,
+        "top_ipTM_pose_DockQ": 0.052,
+        "lig_min": 0.5,
+        "y1385_flip_rate": 0.4
+      },
+      "S05_P5_Clobe_alphaEG": {
+        "n": 5,
+        "DockQ_mean": 0.034,
+        "DockQ_max": 0.05,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "ipTM_mean": 0.764,
+        "top_ipTM_pose_DockQ": 0.0316,
+        "lig_min": 1.54,
+        "y1385_flip_rate": 0.8
+      }
+    },
+    "stage1_bioemu2": {
+      "S01_P1_Nlobe_Gloop": {
+        "n": 10,
+        "DockQ_mean": 0.019,
+        "DockQ_max": 0.022,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "lig_min": 0.77,
+        "y1385_flip_rate": 0.0
+      },
+      "S02_P2_alphaC": {
+        "n": 10,
+        "DockQ_mean": 0.021,
+        "DockQ_max": 0.023,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "lig_min": 0.78,
+        "y1385_flip_rate": 0.0
+      },
+      "S03_P3_Aloop_P1": {
+        "n": 10,
+        "DockQ_mean": 0.034,
+        "DockQ_max": 0.038,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "lig_min": 0.58,
+        "y1385_flip_rate": 0.0
+      },
+      "S04_P4_Clobe_alphaI": {
+        "n": 10,
+        "DockQ_mean": 0.263,
+        "DockQ_max": 0.576,
+        "n_ge_0.23": 5,
+        "n_ge_0.49": 2,
+        "lig_min": 0.94,
+        "y1385_flip_rate": 0.5
+      },
+      "S05_P5_Clobe_alphaEG": {
+        "n": 10,
+        "DockQ_mean": 0.043,
+        "DockQ_max": 0.05,
+        "n_ge_0.23": 0,
+        "n_ge_0.49": 0,
+        "lig_min": 0.7,
+        "y1385_flip_rate": 0.0
+      }
+    },
+    "stage2_propagate_ranking": {},
+    "verdict": {
+      "GATE_A_Stage1_P4_max_DockQ": 0.576,
+      "GATE_A_PASS": true,
+      "GATE_B_Stage2_Rank1_Patch": null,
+      "GATE_B_PASS": false,
+      "OVERALL_DIRECTION2_GO": false
+    }
+  }
+}

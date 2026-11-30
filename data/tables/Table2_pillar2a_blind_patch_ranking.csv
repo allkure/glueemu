@@ -1,0 +1,13 @@
+complex,patch_id,is_native,n_reps,rep1_3ns_dG_tern,rep1_3ns_dG_bridge,rep2_prod_ns,rep2_dG_tern,rep2_H1_H2_tern,rep_spread_tern,rep2_dG_pp,rep2_dG_bridge,mean_dG_tern_kcal,mean_dG_pp_kcal,mean_dG_bridge_kcal,drift_A,true_DockQ,rank_dG_tern,rank_dG_bridge
+9XZG (CRBN–ALK),P1: N-lobe G-loop (propagate #1),False,2,-13.21,-10.6,6.0,-3.68,-2.8 -> -4.5,9.53,6.81,-10.49,-8.45,2.1,-10.54,11.67,0.019,5,5
+9XZG (CRBN–ALK),P2: N-lobe αC-helix,False,2,-51.24,-17.6,6.0,-26.59,-28.7 -> -24.6,24.65,-16.22,-10.38,-38.91,-24.93,-13.99,3.61,0.022,3,3
+9XZG (CRBN–ALK),P3: A-loop / P+1 (Boltz-2 ipTM=0.94),False,2,-22.97,-14.66,6.0,-37.51,-40.1 -> -35.0,14.54,-25.56,-11.96,-30.24,-16.93,-13.31,5.12,0.04,4,4
+9XZG (CRBN–ALK),P4: C-lobe turn-helix (TRUE NATIVE),True,2,-61.0,-19.49,6.0,-49.1,-44.4 -> -53.6,11.9,-31.56,-17.54,-55.05,-36.53,-18.52,4.53,0.578,1,1
+9XZG (CRBN–ALK),P5: C-lobe αE/αG,False,2,-43.01,-16.95,6.0,-42.88,-47.4 -> -38.6,0.13,-27.62,-15.26,-42.95,-26.84,-16.11,4.76,0.045,2,2
+10DW (CRBN–KAT2A),FPS03_C133 (NATIVE),True,1,,,5.0,-52.86,n=1 (5 ns),,-37.3,-15.56,-52.86,-37.3,-15.56,7.84,0.25,1,3
+10DW (CRBN–KAT2A),FPS09_C100 (NATIVE),True,1,,,5.0,-38.84,n=1 (5 ns),,-12.7,-26.14,-38.84,-12.7,-26.14,4.34,0.368,2,1
+10DW (CRBN–KAT2A),FPS01_C41 (decoy),False,1,,,5.0,-33.77,n=1 (5 ns),,-10.44,-23.32,-33.77,-10.44,-23.32,5.29,0.029,3,2
+10DW (CRBN–KAT2A),FPS04_C252 (decoy),False,1,,,5.0,-26.79,n=1 (5 ns),,-11.6,-15.2,-26.79,-11.6,-15.2,5.12,0.011,4,4
+9NFR (CRBN–VAV1),FPS01_C43 (decoy),False,1,,,5.0,-37.44,n=1 (5 ns),,-26.73,-10.71,-37.44,-26.73,-10.71,,0.163,1,2
+9NFR (CRBN–VAV1),FPS02_C33 (NATIVE),True,1,,,5.0,-31.56,n=1 (5 ns),,-19.55,-12.01,-31.56,-19.55,-12.01,,0.212,2,1
+9NFR (CRBN–VAV1),FPS03_C7 (decoy),False,1,,,5.0,-28.81,n=1 (5 ns),,-18.99,-9.81,-28.81,-18.99,-9.81,,0.141,3,3

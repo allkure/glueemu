@@ -1,0 +1,4 @@
+pdb,complex,n_patches_tested,random_top1_prob,blind_rank1_patch,rank_dG_bridge,rank_dG_tern,pre_md_seed_DockQ,pre_md_seed_lig_rmsd_A,pre_md_seed_posebusters,md_start_DockQ,md_end_DockQ,blind_patch_deep20_med_DockQ,blind_patch_deep20_max_DockQ,blind_patch_deep20_hits_ge23
+9XZG,CRBN–TRI-611–ALK,5,0.2,"P4 (C-lobe turn-helix, E1384)",1/5,1/5,0.576,1.2,22/22,0.578,0.332,0.248,0.776,10/20
+10DW,CRBN–A1C5C–KAT2A,4,0.25,"FPS09 (C100, surface Tyr)",1/4,2/4,0.389,2.19,22/22,0.368,0.289,0.385,0.541,20/20
+9NFR,CRBN–MRT-23227–VAV1,3,0.333,"FPS02 (C33, SH3 mimicry)",1/3,2/3,0.265,centroid 2.29 Å,22/22,0.212,0.181,0.29,0.501,15/20

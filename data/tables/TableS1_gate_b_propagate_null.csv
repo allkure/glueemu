@@ -1,0 +1,6 @@
+patch_id,is_native_patch,drift_1us_patch_mean,drift_1us_patch_med,drift_1us_best_frame,best_drift_frame_id,best_drift_frame_true_DockQ,f_retain_patch_mean,f_retain_best_frame,best_ret_frame_id,best_ret_frame_true_DockQ,n_lig_alk_1us_patch_mean,true_DockQ_max_in_patch
+S01_P1_Nlobe_Gloop,False,6.33,5.92,3.38,5,0.0194,0.608,0.69,0,0.0161,30.2,0.0218
+S02_P2_alphaC,False,6.82,6.31,3.8,0,0.0194,0.656,0.75,4,0.0195,61.2,0.0232
+S03_P3_Aloop_P1,False,6.91,6.79,4.17,8,0.0305,0.624,0.815,8,0.0305,54.4,0.0377
+S04_P4_Clobe_alphaI,True,6.76,5.83,5.05,0,0.1583,0.693,0.849,3,0.1371,42.1,0.5762
+S05_P5_Clobe_alphaEG,False,6.91,7.25,4.5,8,0.0316,0.677,0.822,5,0.0426,28.5,0.0495
