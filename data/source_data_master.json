@@ -387,7 +387,7 @@
       "pdb": "10DW",
       "complex": "CRBN\u2013A1C5C\u2013KAT2A",
       "n_patches_tested": 4,
-      "random_top1_prob": 0.25,
+      "random_top1_prob": 0.5,
       "blind_rank1_patch": "FPS09 (C100, surface Tyr)",
       "rank_dG_bridge": "1/4",
       "rank_dG_tern": "2/4",
