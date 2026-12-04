@@ -142,7 +142,7 @@ def plot_figure1(data_dir: str | Path | None = None):
     ax_b.scatter(0.039, 0.931, s=110, facecolor=C_PURPLE, edgecolor="#111111", lw=0.8, marker="*", zorder=6)
 
     for lab, xy, xytext in [
-        ("Y1385A KO", (0.039, 0.931), (0.31, 0.99)),
+        ("Y1385A", (0.039, 0.931), (0.31, 0.99)),
         ("9XZG WT", (0.039, 0.917), (0.31, 0.90)),
         ("9NFR*", (0.142, 0.908), (0.36, 0.81)),
         ("23SR*", (0.029, 0.822), (0.31, 0.72)),
@@ -155,7 +155,7 @@ def plot_figure1(data_dir: str | Path | None = None):
     ax_b.axvline(DOCKQ_ACCEPTABLE, color="#6B7280", ls="--", lw=0.9)
     ax_b.axhline(0.75, color="#9CA3AF", ls=":", lw=0.9)
     ax_b.set_xlim(-0.03, 0.86); ax_b.set_ylim(ymin_b, ymax_b)
-    ax_b.set_xlabel("Boltz-2 DockQ"); ax_b.set_ylabel("Boltz-2 ipTM"); ax_b.set_title("ipTM Hallucination & KO Inversion", pad=10)
+    ax_b.set_xlabel("Boltz-2 DockQ"); ax_b.set_ylabel("Boltz-2 ipTM"); ax_b.set_title("Boltz-2 ipTM vs. DockQ Accuracy", pad=10)
 
     # Panel c: Log-scale single-frame E3 pocket anchoring gate (all 10/10 complexes!)
     ax_c = fig.add_subplot(gs[1, 1])
@@ -413,7 +413,7 @@ def plot_figure4(data_dir: str | Path | None = None):
     ax_a.axvline(0, color="#111111", lw=0.8)
     ax_a.set_yticks(y); ax_a.set_yticklabels([g[0] for g in sar_order], fontsize=8.8)
     ax_a.set_xlim(-58, 2); ax_a.set_xlabel(r"$\Delta G_{\mathrm{ternary}}$ (kcal/mol, mean $\pm$ SEM)")
-    ax_a.set_title("Act 1: Cryo-EM & SAR (8 ns)", pad=10)
+    ax_a.set_title("Act 1: Cryo-EM & in silico Ablations (8 ns)", pad=10)
     ax_a.legend(loc="center left", bbox_to_anchor=(0.01, 0.24), frameon=True, facecolor="white", fontsize=8.0)
 
     ax_b = fig.add_subplot(gs[0, 1])
